@@ -1,0 +1,33 @@
+{
+  "__meta": {
+    "domainName": "MintAuth",
+    "domainVersion": "1",
+    "updatedAt": "2024-01-15T10:30:00.000Z",
+    "maintainer": "NFT Team <nft-team@example.com>",
+    "note": "IMPORTANTE: Estos son valores de ejemplo/placeholder. Deben reemplazarse con direcciones reales en despliegues de producción. Verificar que env.CHAIN_ID coincida con una clave existente en este archivo."
+  },
+  "11155111": {
+    "verifyingContract": "0x1234567890123456789012345678901234567890",
+    "standard": "ERC721",
+    "collectionName": "Test Collection Sepolia",
+    "notes": "Contrato de prueba en Sepolia - PLACEHOLDER"
+  },
+  "1": {
+    "verifyingContract": "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd",
+    "standard": "ERC721",
+    "collectionName": "Production Collection",
+    "notes": "Contrato principal en Ethereum Mainnet - PLACEHOLDER"
+  },
+  "137": {
+    "verifyingContract": "0x9876543210987654321098765432109876543210",
+    "standard": "ERC1155",
+    "collectionName": "Multi-Token Collection",
+    "notes": "Contrato multi-token en Polygon - PLACEHOLDER"
+  },
+  "8453": {
+    "verifyingContract": "0xfedcbafedcbafedcbafedcbafedcbafedcbafed",
+    "standard": "ERC721",
+    "collectionName": "Base Collection",
+    "notes": "Contrato en Base L2 - PLACEHOLDER"
+  }
+}
